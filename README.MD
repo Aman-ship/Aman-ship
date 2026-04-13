@@ -87,5 +87,4 @@ I work across operations, engineering, and business teams to align priorities an
 ## Connect
 
 - LinkedIn: linkedin.com/in/amanmishra  
-- Portfolio: https://github.com/weekendpm
 - Email: amanm02468@gmail.com
