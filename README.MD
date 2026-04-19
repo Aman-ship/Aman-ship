@@ -1,6 +1,6 @@
 # Hi, I'm Aman Mishra
 
-Experiment-driven Product Manager with ~3 years of experience building AI-powered features, automation systems, SaaS workflows, and customer experience products. I focus on turning operational pain points into scalable products that improve adoption, efficiency, and growth.
+Experiment-driven Product professional with ~3 years of experience building AI-powered features, automation systems, SaaS workflows, and customer experience products. I focus on turning operational pain points into scalable products that improve adoption, efficiency, and growth.
 
 My work sits at the intersection of product thinking, execution, and systems design—taking ambiguous problems, validating solutions through experiments, and shipping measurable outcomes.
 
