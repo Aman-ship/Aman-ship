@@ -86,5 +86,5 @@ I work across operations, engineering, and business teams to align priorities an
 
 ## Connect
 
-- LinkedIn: linkedin.com/in/amanmishra  
+- LinkedIn: www.linkedin.com/in/aman-mishra-0o 
 - Email: amanm02468@gmail.com
